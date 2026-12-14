@@ -1,1 +1,8 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.sundarapandyanhv_commits.twa",
+    "sha256_cert_fingerprints": ["B5:46:52:ED:44:32:A3:06:17:CE:10:32:29:A5:37:8D:0D:76:6F:D7:46:CC:02:2D:89:E3:F2:6D:22:2A:F2:FC"]
+  }
+}]
